@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/SRUJANX1326/Submission/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/SRUJANX1326/Submission/tree/master/0125-valid-palindrome) |
 | [0318-maximum-product-of-word-lengths](https://github.com/SRUJANX1326/Submission/tree/master/0318-maximum-product-of-word-lengths) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/SRUJANX1326/Submission/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/SRUJANX1326/Submission/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/SRUJANX1326/Submission/tree/master/0283-move-zeroes) |
@@ -592,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/SRUJANX1326/Submission/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SRUJANX1326/Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0516-longest-palindromic-subsequence](https://github.com/SRUJANX1326/Submission/tree/master/0516-longest-palindromic-subsequence) |
@@ -716,4 +719,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/SRUJANX1326/Submission/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
