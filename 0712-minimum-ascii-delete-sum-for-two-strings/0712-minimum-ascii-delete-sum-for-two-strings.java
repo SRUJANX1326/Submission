@@ -2,8 +2,6 @@ class Solution {
     String one, two;
     int m, n;
     int[][] dp;
-    ArrayList<String> result = new ArrayList();
-
     public void dp_table() {
         m = one.length();
         n = two.length();
