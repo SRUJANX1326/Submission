@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/SRUJANX1326/Submission/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 | [0231-power-of-two](https://github.com/SRUJANX1326/Submission/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/SRUJANX1326/Submission/tree/master/0342-power-of-four) |
 ## Bit Manipulation
@@ -497,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/SRUJANX1326/Submission/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/SRUJANX1326/Submission/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 | [0283-move-zeroes](https://github.com/SRUJANX1326/Submission/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/SRUJANX1326/Submission/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/SRUJANX1326/Submission/tree/master/0344-reverse-string) |
@@ -624,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 | [0654-maximum-binary-tree](https://github.com/SRUJANX1326/Submission/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/SRUJANX1326/Submission/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/SRUJANX1326/Submission/tree/master/0844-backspace-string-compare) |
@@ -740,4 +743,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
+## Linked List
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
