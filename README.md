@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SRUJANX1326/Submission/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SRUJANX1326/Submission/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/SRUJANX1326/Submission/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/SRUJANX1326/Submission/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/SRUJANX1326/Submission/tree/master/2390-removing-stars-from-a-string) |
 | [2549-count-distinct-numbers-on-board](https://github.com/SRUJANX1326/Submission/tree/master/2549-count-distinct-numbers-on-board) |
 | [3174-clear-digits](https://github.com/SRUJANX1326/Submission/tree/master/3174-clear-digits) |
@@ -766,4 +767,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/SRUJANX1326/Submission/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/SRUJANX1326/Submission/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/SRUJANX1326/Submission/tree/master/2181-merge-nodes-in-between-zeros) |
 <!---LeetCode Topics End-->
