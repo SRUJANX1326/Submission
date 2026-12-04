@@ -498,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SRUJANX1326/Submission/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/SRUJANX1326/Submission/tree/master/0011-container-with-most-water) |
+| [0061-rotate-list](https://github.com/SRUJANX1326/Submission/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/SRUJANX1326/Submission/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 | [0283-move-zeroes](https://github.com/SRUJANX1326/Submission/tree/master/0283-move-zeroes) |
@@ -748,5 +749,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/SRUJANX1326/Submission/tree/master/0061-rotate-list) |
 | [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
