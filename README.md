@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/SRUJANX1326/Submission/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/SRUJANX1326/Submission/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/SRUJANX1326/Submission/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/SRUJANX1326/Submission/tree/master/0258-add-digits) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/SRUJANX1326/Submission/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/SRUJANX1326/Submission/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/SRUJANX1326/Submission/tree/master/0143-reorder-list) |
 | [0231-power-of-two](https://github.com/SRUJANX1326/Submission/tree/master/0231-power-of-two) |
@@ -766,6 +768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/SRUJANX1326/Submission/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/SRUJANX1326/Submission/tree/master/0061-rotate-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/SRUJANX1326/Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/SRUJANX1326/Submission/tree/master/0116-populating-next-right-pointers-in-each-node) |
