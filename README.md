@@ -1,4 +1,92 @@
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode Submission Archive
+
+A structured collection of coding-problem solutions maintained while practicing data structures, algorithms, and problem-solving patterns on [LeetCode](https://leetcode.com/).
+
+This repository is organized by problem ID and title. Each problem has its own directory, making solutions easy to browse, revisit, and improve.
+
+## Progress
+
+| Difficulty | Solved |
+|:--|--:|
+| 🟢 Easy | **176** |
+| 🟡 Medium | **50** |
+| 🔴 Hard | **2** |
+| **Total** | **228** |
+
+> Counts reflect the repository's tracked `stats.json` snapshot and may change as new submissions are added.
+
+## What you'll find here
+
+- **Problem-by-problem solutions** — directories use the LeetCode problem ID and a readable problem slug.
+- **Java-first practice** — most tracked implementations are written in Java, with a small number of Python solutions.
+- **Individual problem notes** — many problem folders include a README with the original prompt or supporting details.
+- **Topic index** — the automatically generated index below groups problems by their LeetCode tags.
+
+## Concepts covered
+
+The collection includes practice across a broad range of interview topics, including:
+
+- **Arrays and strings:** traversal, frequency counting, prefix/suffix techniques, and two pointers.
+- **Hashing and sorting:** hash maps, sets, ordering, and lookup strategies.
+- **Linked lists:** pointer manipulation, reversal, merging, and cycle-related techniques.
+- **Trees and graphs:** binary trees, binary search trees, DFS, BFS, and grid traversal.
+- **Searching and recursion:** binary search, recursive decomposition, and backtracking-style reasoning.
+- **Dynamic programming:** subsequences, string DP, and optimization over subproblems.
+- **Stacks, queues, and greedy methods:** sequence validation, scheduling choices, and local optimization.
+- **Math and bit manipulation:** number properties, arithmetic, and bitwise operations.
+
+## Repository structure
+
+```text
+Submission/
+├── 0001-two-sum/
+│   ├── README.md
+│   └── solution source file
+├── 0002-add-two-numbers/
+│   ├── README.md
+│   └── solution source file
+├── ...
+├── stats.json
+└── README.md
+```
+
+Each numbered folder represents a problem. The exact source filename and available notes vary by submission.
+
+## Browse solutions
+
+1. Open a problem folder from the repository.
+2. Read its problem-specific README, when present.
+3. Review the Java or Python implementation.
+4. Use the problem ID or title to find the corresponding challenge on LeetCode.
+
+The **LeetCode Topics** index below provides another way to discover solutions by concept.
+
+## Running a Java solution locally
+
+Most submissions are written for LeetCode's expected class and method signature. They may rely on platform-provided types such as `ListNode`, `TreeNode`, or a predefined test harness, so a solution may not run as a standalone program without those definitions.
+
+For a standalone Java file that has a compatible entry point, compile and run it with:
+
+```bash
+javac Solution.java
+java Solution
+```
+
+Use a recent JDK and adapt the filename or test harness as needed. Python submissions can be run with Python 3 when their required inputs and platform-specific definitions are supplied.
+
+## Notes
+
+- These solutions are a personal learning and practice archive, not an official LeetCode solution set.
+- Problem statements and platform test cases belong to LeetCode.
+- Solutions may be revisited and optimized over time; check each implementation for its current approach and complexity.
+- The tracked progress is a snapshot rather than a live LeetCode synchronization guarantee.
+
+## Acknowledgements
+
+Problem challenges are provided by [LeetCode](https://leetcode.com/). The original submission structure and topic metadata are maintained with the help of [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0).
+
+---
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Tree
